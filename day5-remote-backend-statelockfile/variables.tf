@@ -26,3 +26,11 @@ variable "vpc_name" {
   description = "The name of the VPC"
   default     = "my-vpc-kishore"
 }
+variable "subnet_cidr" {
+  description = "The CIDR block for the subnet"
+  default     = "10.0.1.0/24"
+}   
+variable "subnet_name" {
+  description = "The name of the subnet"
+  default     = "10.0.2.0/24"   
+}
