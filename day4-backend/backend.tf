@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
     bucket = "my-python-boto3-kanna123"
-    key    = "state.tfstate"
+    key    = "terraform.tfstate"
     region = "us-west-2"
   }
 }
