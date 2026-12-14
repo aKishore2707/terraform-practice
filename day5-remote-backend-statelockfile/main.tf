@@ -12,6 +12,13 @@ resource "aws_s3_bucket" "my_bucket" {
 }
 
 resource "aws_vpc" "name" {
-    vpc_name = var.vpc_name
-    cidr_block = var.vpc_cidr
+  cidr_block = var.vpc_cidr
+  tags = {
+    Name = var.vpc_name
+  }
+}
+resource "aws_subnet" "my_subnet" {
+  vpc_id            = aws_vpc.name.id
+  cidr_block        = var.subnet_cidr
+  availability_zone = "us-west-2a" 
 }
