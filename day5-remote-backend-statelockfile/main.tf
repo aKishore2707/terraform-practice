@@ -11,3 +11,7 @@ resource "aws_s3_bucket" "my_bucket" {
   tags   = var.tags
 }
 
+resource "aws_vpc" "name" {
+    vpc_name = var.vpc_name
+    cidr_block = var.vpc_cidr
+}
