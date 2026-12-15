@@ -16,12 +16,10 @@ resource "aws_vpc" "name" {
   tags = {
     Name = var.vpc_name
   }
-<<<<<<< HEAD
-=======
 }
 resource "aws_subnet" "my_subnet" {
   vpc_id            = aws_vpc.name.id
   cidr_block        = var.subnet_cidr
-  availability_zone = "us-west-2a" 
->>>>>>> 72cfd00064fa84649b1c832204c427b220a7e918
+  availability_zone = "us-west-2a"  
+  
 }
